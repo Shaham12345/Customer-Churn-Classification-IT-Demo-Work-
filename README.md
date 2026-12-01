@@ -1,57 +1,107 @@
-# Simple Customer Churn Classification
+# Customer Churn Classification
 
-A beginner-friendly binary classification project using synthetic CSV data.
+## 1. Project Overview
 
-## Goal
-Predict whether a customer will leave a service (`churn`):
-- `0` = No
-- `1` = Yes
+This project implements a simple machine learning classification model to predict whether a customer is likely to leave a service.
 
-## Folder structure
+The project uses synthetic CSV data and Logistic Regression.
+
+## 2. Project Objectives
+
+- Generate and use synthetic customer data.
+- Perform basic data preprocessing.
+- Train a classification model.
+- Evaluate model performance.
+- Predict customer churn using new input data.
+
+## 3. Dataset Description
+
+The dataset contains 500 artificially generated customer records.
+
+| Feature | Description |
+|---|---|
+| age | Customer age |
+| monthly_spend | Monthly customer spending |
+| support_calls | Number of support calls |
+| tenure_months | Customer subscription duration |
+| churn | Target variable (0 = No, 1 = Yes) |
+
+## 4. Folder Structure
+
 ```text
-simple_classification_project/
+Customer-Churn-Classification/
 ├── data/
 │   └── customers.csv
 ├── models/
-│   └── classification_model.joblib   # created after training
 ├── src/
 │   ├── train.py
 │   └── predict.py
 ├── requirements.txt
-└── README.md
+├── README.md
+└── .gitignore
 ```
 
-## 1. Create and activate a virtual environment (Windows PowerShell)
-```powershell
+## 5. Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Joblib
+- Git and GitHub
+- Visual Studio Code
+
+## 6. Machine Learning Algorithm
+
+Logistic Regression is used to perform binary classification.
+
+The target variable is:
+
+- 0 – Customer is not likely to churn.
+- 1 – Customer is likely to churn.
+
+## 7. Model Evaluation
+
+The model achieved the following results on the test dataset:
+
+- Accuracy: 79%
+- Precision (Class 0): 71%
+- Precision (Class 1): 85%
+- Recall (Class 0): 80%
+- Recall (Class 1): 78%
+
+## 8. Installation and Execution
+
+### Create a virtual environment
+
+```bash
 python -m venv venv
+```
+
+### Activate the environment (Windows PowerShell)
+
+```powershell
 .\venv\Scripts\Activate.ps1
 ```
 
-## 2. Install libraries
-```powershell
+### Install dependencies
+
+```bash
 pip install -r requirements.txt
 ```
 
-## 3. Train the model
-Run from the project root folder:
-```powershell
+### Train the model
+
+```bash
 python src/train.py
 ```
-The script splits the CSV into training and testing sets, scales the features,
-trains Logistic Regression, prints evaluation metrics, and saves the model.
 
-## 4. Make a prediction
-```powershell
+### Make predictions
+
+```bash
 python src/predict.py
 ```
 
-## Dataset columns
-| Column | Meaning |
-|---|---|
-| age | Customer age |
-| monthly_spend | Monthly amount spent |
-| support_calls | Number of support calls |
-| tenure_months | How long the customer has been with the service |
-| churn | Target class: 0 or 1 |
+## 9. Conclusion
 
-The dataset is synthetic (artificially generated for practice), not real customer data.
+This project demonstrates a basic end-to-end machine learning classification workflow using synthetic customer data. It covers data preparation, model training, evaluation, model saving, and prediction.
