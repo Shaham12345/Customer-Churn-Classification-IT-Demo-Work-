@@ -105,3 +105,12 @@ python src/predict.py
 ## 9. Conclusion
 
 This project demonstrates a basic end-to-end machine learning classification workflow using synthetic customer data. It covers data preparation, model training, evaluation, model saving, and prediction.
+
+## 10. Reproducibility
+
+The project uses a fixed random state (42) to make the
+train-test split reproducible.
+
+The dataset is divided into:
+- 80% training data
+- 20% testing data
